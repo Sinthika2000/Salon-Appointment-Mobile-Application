@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "43574502382",
+    "project_id": "salonappointment-ad6a6",
+    "storage_bucket": "salonappointment-ad6a6.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:43574502382:android:8b646ecc4cd3c5d62964ff",
+        "android_client_info": {
+          "package_name": "edu.cinec.salonappointment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYbpgQi2yQyeznzBgUoF4-lzA7_mwj9hA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
